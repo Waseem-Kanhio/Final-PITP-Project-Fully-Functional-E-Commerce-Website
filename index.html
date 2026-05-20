@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone - Best Online Shopping Site</title>
+    <meta name="description" content="Shop the best products at Amazon Clone - Electronics, Fashion, Home essentials, Beauty and more. Free shipping on orders over $25.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.webp">
+</head>
+
+<body>
+    <header>
+        <div class="navBar" >
+            <div class="nav_logo border">
+                <div class="logo" style="padding-bottom: 3px;"></div>
+            </div>
+            <div class="nav-addres">
+                <p class="add-first">Deliver to</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="add-second">Pakistan</p>
+                </div>
+            </div>
+            <div class="navsearch">
+                <select class="search-select">
+                    <option>All</option>
+                </select>
+                <input placeholder="Search Amazon" class="search-input" id="homepage-search">
+                <div class="searchicon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="language">
+                <img src="language.jpg" height="19px" width="30px" alt="Language selector">
+                <select class="selectlanguage">
+                    <option>EN</option>
+                </select>
+            </div>
+            <div class="signin">
+                <p><span class="line1">Hello, Sign in</span></p>
+                <p><span class="line2">Accounts & Lists</span></p>
+            </div>
+            <div class="return-order">
+                <p><span class="return">Returns</span></p>
+                <p><span class="order">& Orders</span></p>
+            </div>
+            <a href="cart.html" style="text-decoration: none; color: white;">
+                <div class="cart">
+                    <div class="carticon"><i class="fa-solid fa-cart-shopping"></i></div>
+                    <p class="cartname">Cart (<span id="cart-count">0</span>)</p>
+                </div>
+            </a>
+        </div>
+        <div class="panel">
+            <div class="iconall">
+                <i class="fa-solid fa-bars"></i>
+                <p class="all">All</p>
+            </div>
+            <div class="options">
+                <p><a href="index.html" style="color: white; text-decoration: none;">Home</a></p>
+                <p><a href="products.html" style="color: white; text-decoration: none;">Products</a></p>
+                <p><a href="cart.html" style="color: white; text-decoration: none;">Cart</a></p>
+                <p>Today's Deals</p>
+                <p>Gift Cards</p>
+                <p>Sell</p>
+                <p>Registry</p>
+                <p>Prime Video</p>
+                <p>Customer Service</p>
+            </div>
+            <div class="deals">
+                Shop deals in Electronics
+            </div>
+        </div>
+    </header>
+    <div class="herosection"></div>
+    <div class="shop">
+        <div class="shopsection">
+            <div class="box1 box" data-product-id="1">
+                <h2>Get your game on</h2>
+                <div class="gaming"></div>
+                <button class="quick-add-btn" onclick="addToCartAndNotify(1)">Add to Cart - $499</button>
+                <h6 class="links"
+                    style="font-size: small; font-weight: 10; margin-top: 10px; color: rgb(80 , 80 ,217);">Shop gaming
+                </h6>
+            </div>
+            <div class="box2 box" data-product-id="11">
+                <h2>Shop for your home essentials</h2>
+                <div class="homeEssential" style="margin-top: 5px;">
+                    <div class="box2row1" style="display: flex;">
+                        <div class="essential1" style="margin-right: 19px;">
+                            <img src="Cleaningtools_essential(1).jpg" alt="Cleaning Tools" height="80px" width="120px">
+                            <p style="font-size: 12px;">Cleaning Tools</p>
+                        </div>
+                        <div class="essential2">
+                            <img src="home_essential.jpg" alt="Home Storage" height="80px" width="120px">
+                            <p style="font-size: 12px;">Home Storage</p>
+                        </div>
+                    </div>
+                    <div class="box2row2" style="display: flex; margin-top: 29px;">
+                        <div class="essential3" style="margin-right: 19px;">
+                            <img src="Home_Decor_essential(3).jpg" alt="Home Decor" height="80px" width="120px">
+                            <p style="font-size: 12px;">Home Decor</p>
+                        </div>
+                        <div class="essential4">
+                            <img src="Beddind_Essential(4).jpg" alt="Bedding" height="80px" width="120px">
+                            <p style="font-size: 12px;">Bedding</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="quick-add-btn" onclick="addToCartAndNotify(11)">Add to Cart - $79</button>
+                <h6 class="links"
+                    style="font-size: small; font-weight: 10; margin-top: 30px; color: rgb(80 , 80 ,217);">Discover more
+                    in Home</h6>
+            </div>
+            <div class="box3 box" data-product-id="12">
+                <h2>New home arrivals under $50</h2>
+                <div class="homeEssential" style="margin-top: 5px;">
+                    <div class="box3row1" style="display: flex;">
+                        <div class="essential1" style="margin-right: 19px;">
+                            <img src="Kitching_and_dinning.jpg" alt="Kitchen & Dining" height="80px" width="120px">
+                            <p style="font-size: 12px;">Kitchen & Dinning</p>
+                        </div>
+                        <div class="essential2">
+                            <img src="Home_improvement.jpg" alt="Home Improvement" height="80px" width="120px">
+                            <p style="font-size: 12px;">Home Improvement</p>
+                        </div>
+                    </div>
+                    <div class="box2row2" style="display: flex; margin-top: 29px;">
+                        <div class="essential3" style="margin-right: 19px;">
+                            <img src="Decor.jpg" alt="Decor" height="80px" width="120px">
+                            <p style="font-size: 12px;">Decor</p>
+                        </div>
+                        <div class="essential4">
+                            <img src="Bedding_and_bath.jpg" alt="Bedding and bath" height="80px" width="120px">
+                            <p style="font-size: 12px;">Bedding and bath</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="quick-add-btn" onclick="addToCartAndNotify(12)">Add to Cart - $45</button>
+                <h6 class="links"
+                    style="font-size: small; font-weight: 10; margin-top: 30px; color: rgb(80 , 80 ,217);">Shop the
+                    latest from Home</h6>
+            </div>
+            <div class="box4 box" data-product-id="4">
+                <h2>Top categories in kitchen appliances</h2>
+                <div class="box4row1" style="margin-top: 10px;">
+                    <img src="Cooker.jpg" alt="Cooker" height="128" width="258px">
+                    <p style="font-size: 12px;">Cooker</p>
+                </div>
+                <div class="box4row2" style=" display: flex; margin-top: 10px;">
+                    <div class="essential2" style="margin-right: 8px;">
+                        <img src="Cofee.jpg" alt="Coffee" height="75px" width="80px">
+                        <p style="font-size: 12px;">Coffee</p>
+                    </div>
+                    <div class="essential3" style="margin-right: 8px;">
+                        <img src="Pots and....jpg" alt="Pots and pans" height="75px" width="80px">
+                        <p style="font-size: 12px;">Pots and...</p>
+                    </div>
+                    <div class="essential4">
+                        <img src="Kettles.jpg" alt="Kettles" height="75px" width="80px">
+                        <p style="font-size: 12px;">Kettles</p>
+                    </div>
+                </div>
+                <button class="quick-add-btn" onclick="addToCartAndNotify(4)">Add to Cart - $89</button>
+                <h6 class="links"
+                    style="font-size: small; font-weight: 10; margin-top: 20px; color: rgb(80 , 80 ,217);">Explore all
+                    products in Kitchen</h6>
+            </div>
+        </div>
+        <div class="box5 box" style="margin-left: 16px; margin-top: 10px;" data-product-id="16">
+            <h2>Get ready for Easter</h2>
+            <div class="box5row1" style="margin-top: 29px; display: flex;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="EasterBunny.jpg" alt="Easter bunny" height="80px" width="120px">
+                    <p style="font-size: 12px;">Easter bunny</p>
+                </div>
+                <div class="easter2">
+                    <img src="EasterBasket.jpg" alt="Easter basket" height="80px" width="120px">
+                    <p style="font-size: 12px;">Easter basket</p>
+                </div>
+            </div>
+            <div class="box5row2" style="display: flex; margin-top: 29px;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="EasterDecor.jpg" alt="Easter Decor" height="80px" width="120px">
+                    <p style="font-size: 12px;">Easter Decor</p>
+                </div>
+                <div class="easter2">
+                    <img src="EasterBaking.jpg" alt="Easter baking" height="80px" width="120px">
+                    <p style="font-size: 12px;">Easter baking</p>
+                </div>
+            </div>
+            <button class="quick-add-btn" onclick="addToCartAndNotify(16)">Add to Cart - $55</button>
+            <h6 class="links" style="font-size: small; font-weight: 10; margin-top: 40px; color: rgb(80 , 80 ,217);">
+                Shop for Easter</h6>
+        </div>
+        <div class="box6 box" style="margin-top: 10px;" data-product-id="6">
+            <h2>Shop Fashion for less</h2>
+            <div class="box6row1" style="margin-top: 29px; display: flex;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="jeansUnder.jpg" alt="Jeans under $50" height="80px" width="120px">
+                    <p style="font-size: 12px;">Jeans under $50</p>
+                </div>
+                <div class="easter2">
+                    <img src="TopsUnder.jpg" alt="Tops Under $25" height="80px" width="120px">
+                    <p style="font-size: 12px;">Tops Under $25</p>
+                </div>
+            </div>
+            <div class="box6row2" style="display: flex; margin-top: 29px;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="DressUnder.jpg" alt="Dresses under $30" height="80px" width="120px">
+                    <p style="font-size: 12px;">Dresses under $30</p>
+                </div>
+                <div class="easter2">
+                    <img src="Shoes.jpg" alt="Shoes Under $50" height="80px" width="120px">
+                    <p style="font-size: 12px;">Shoes Under $50</p>
+                </div>
+            </div>
+            <button class="quick-add-btn" onclick="addToCartAndNotify(6)">Add to Cart - $49</button>
+            <h6 class="links" style="font-size: small; font-weight: 10; margin-top: 40px; color: rgb(80 , 80 ,217);">See
+                all deals</h6>
+        </div>
+        <div class="box7 box" style="margin-top: 10px;" data-product-id="10">
+            <h2>Fashion trends you like</h2>
+            <div class="box7row1" style="margin-top: 29px; display: flex;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Dresses.jpg" alt="Dresses" height="80px" width="120px">
+                    <p style="font-size: 12px;">Dresses</p>
+                </div>
+                <div class="easter2">
+                    <img src="Knits.jpg" alt="Knits" height="80px" width="120px">
+                    <p style="font-size: 12px;">Knits</p>
+                </div>
+            </div>
+            <div class="box7row2" style="display: flex; margin-top: 29px;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Jackets.jpg" alt="Jackets" height="80px" width="120px">
+                    <p style="font-size: 12px;">Jackets</p>
+                </div>
+                <div class="easter2">
+                    <img src="Jwelry.jpg" alt="Jewelry" height="80px" width="120px">
+                    <p style="font-size: 12px;">Jewelry</p>
+                </div>
+            </div>
+            <button class="quick-add-btn" onclick="addToCartAndNotify(10)">Add to Cart - $25</button>
+            <h6 class="links" style="font-size: small; font-weight: 10; margin-top: 30px; color: rgb(80 , 80 ,217);">
+                Explore more</h6>
+        </div>
+        <div class="box8 box" style="margin-top: 10px;" data-product-id="13">
+            <h2>Easy updates for elevated spaces</h2>
+            <div class="box8row1" style="margin-top: 29px; display: flex;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="BasketsAndHampers.jpg" alt="Baskets and hampers" height="80px" width="120px">
+                    <p style="font-size: 12px;">Baskets and hampers</p>
+                </div>
+                <div class="easter2">
+                    <img src="Hardware.jpg" alt="Hardware" height="80px" width="120px">
+                    <p style="font-size: 12px;">Hardware</p>
+                </div>
+            </div>
+            <div class="box8row2" style="display: flex; margin-top: 29px;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="AccentFurniture.jpg" alt="Accent furniture" height="80px" width="120px">
+                    <p style="font-size: 12px;">Accent furniture</p>
+                </div>
+                <div class="easter2">
+                    <img src="WallpaperAndPaint.jpg" alt="wallpaper & paint" height="80px" width="120px">
+                    <p style="font-size: 12px;">wallpaper & paint</p>
+                </div>
+            </div>
+            <button class="quick-add-btn" onclick="addToCartAndNotify(13)">Add to Cart - $59</button>
+            <h6 class="links" style="font-size: small; font-weight: 10; margin-top: 30px; color: rgb(80 , 80 ,217);">
+                Shop home products</h6>
+        </div>
+        <div class="boxzero box"
+            style="border: 15px,solid,white; width: 1200px; height: 260px; margin-top: 10px; margin-left: 16px;">
+            <h2>Top picks for Pakistan</h2>
+            <div class="images" style="display: flex;">
+                <div class="img1" style="margin-right: 35px; margin-top: 19px;"><img src="img1.jpg" alt="Product 1"
+                        height="200px" width="100px"></div>
+                <div class="img2" style="margin-right: 35px; margin-top: 19px;"><img src="img2.jpg" alt="Product 2"
+                        height="200px" width="130px"></div>
+                <div class="img3" style="margin-right: 35px; margin-top: 19px;"><img src="img3.jpg" alt="Product 3"
+                        height="200px" width="250px"></div>
+                <div class="img4" style="margin-right: 35px; margin-top: 19px;"><img src="img4.jpg" alt="Product 4"
+                        height="200px" width="150px"></div>
+                <div class="img5" style="margin-right: 35px; margin-top: 19px;"><img src="img5.jpg" alt="Product 5"
+                        height="200px" width="220px"></div>
+                <div class="img6" style="margin-right: 35px; margin-top: 19px;"><img src="img6.jpg" alt="Product 6"
+                        height="200px" width="170px"></div>
+            </div>
+        </div>
+        <div class="box9 box" style="margin-top: 10px; margin-left: 16px;" data-product-id="17">
+            <h2>Level up beauty routine</h2>
+            <div class="box9row1" style="margin-top: 29px; display: flex;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Makeup.jpg" alt="Makeup" height="80px" width="120px">
+                    <p style="font-size: 12px;">Makeup</p>
+                </div>
+                <div class="easter2">
+                    <img src="Brushes.jpg" alt="Brushes" height="80px" width="120px">
+                    <p style="font-size: 12px;">Brushes</p>
+                </div>
+            </div>
+            <div class="box8row2" style="display: flex; margin-top: 29px;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Sponges.jpg" alt="Sponges" height="80px" width="120px">
+                    <p style="font-size: 12px;">Sponges</p>
+                </div>
+                <div class="easter2">
+                    <img src="Mirrors.jpg" alt="Mirrors" height="80px" width="120px">
+                    <p style="font-size: 12px;">Mirrors</p>
+                </div>
+            </div>
+            <button class="quick-add-btn" onclick="addToCartAndNotify(17)">Add to Cart - $19</button>
+            <h6 class="links" style="font-size: small; font-weight: 10; margin-top: 30px; color: rgb(80 , 80 ,217);">See
+                more</h6>
+        </div>
+        <div class="box8 box" style="margin-top: 10px;" data-product-id="18">
+            <h2>Gear up to get fit</h2>
+            <div class="box8row1" style="margin-top: 29px; display: flex;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Clothing.jpg" alt="Clothing" height="100px" width="120px">
+                    <p style="font-size: 12px;">Clothing</p>
+                </div>
+                <div class="easter2">
+                    <img src="Trackers.jpg" alt="Trackers" height="100px" width="120px">
+                    <p style="font-size: 12px;">Trackers</p>
+                </div>
+            </div>
+            <div class="box8row2" style="display: flex; margin-top: 29px;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Equipment.jpg" alt="Equipment" height="100px" width="120px">
+                    <p style="font-size: 12px;">Equipment</p>
+                </div>
+                <div class="easter2">
+                    <img src="Deals.jpg" alt="Deals" height="100px" width="120px">
+                    <p style="font-size: 12px;">Deals</p>
+                </div>
+            </div>
+            <button class="quick-add-btn" onclick="addToCartAndNotify(18)">Add to Cart - $199</button>
+            <h6 class="links" style="font-size: small; font-weight: 10; margin-top: 25px; color: rgb(80 , 80 ,217);">
+                Discover more</h6>
+        </div>
+        <div class="box8 box" style="margin-top: 10px;" data-product-id="3">
+            <h2>Most-loved watches</h2>
+            <div class="box8row1" style="margin-top: 29px; display: flex;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Women.jpg" alt="Women watches" height="100px" width="120px">
+                    <p style="font-size: 12px;">Women</p>
+                </div>
+                <div class="easter2">
+                    <img src="Men.jpg" alt="Men watches" height="100px" width="120px">
+                    <p style="font-size: 12px;">Men</p>
+                </div>
+            </div>
+            <div class="box8row2" style="display: flex; margin-top: 29px;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Girls.jpg" alt="Girls watches" height="100px" width="120px">
+                    <p style="font-size: 12px;">Girls</p>
+                </div>
+                <div class="easter2">
+                    <img src="Boys.jpg" alt="Boys watches" height="100px" width="120px">
+                    <p style="font-size: 12px;">Boys</p>
+                </div>
+            </div>
+            <button class="quick-add-btn" onclick="addToCartAndNotify(3)">Add to Cart - $249</button>
+            <h6 class="links" style="font-size: small; font-weight: 10; margin-top: 25px; color: rgb(80 , 80 ,217);">
+                Discover more</h6>
+        </div>
+        <div class="box8 box" style="margin-top: 10px;" data-product-id="2">
+            <h2>Most-loved travel essentials</h2>
+            <div class="box8row1" style="margin-top: 29px; display: flex;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Backpacks.jpg" alt="Backpacks" height="80px" width="120px">
+                    <p style="font-size: 12px;">Backpacks</p>
+                </div>
+                <div class="easter2">
+                    <img src="Suitcases.jpg" alt="Suitcases" height="80px" width="120px">
+                    <p style="font-size: 12px;">Suitcases</p>
+                </div>
+            </div>
+            <div class="box8row2" style="display: flex; margin-top: 29px;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Accessories.jpg" alt="Accessories" height="80px" width="120px">
+                    <p style="font-size: 12px;">Accessories</p>
+                </div>
+                <div class="easter2">
+                    <img src="Handbags.jpg" alt="Handbags" height="80px" width="120px">
+                    <p style="font-size: 12px;">Handbags</p>
+                </div>
+            </div>
+            <button class="quick-add-btn" onclick="addToCartAndNotify(2)">Add to Cart - $99</button>
+            <h6 class="links" style="font-size: small; font-weight: 10; margin-top: 30px; color: rgb(80 , 80 ,217);">
+                Discover more</h6>
+        </div>
+        <div class="box9 box" style="margin-top: 10px; margin-left: 16px;" data-product-id="20">
+            <h2>Gaming merchandise</h2>
+            <div class="box8row1" style="margin-top: 29px; display: flex;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Apparel.jpg" alt="Apparel" height="80px" width="120px">
+                    <p style="font-size: 12px;">Apparel</p>
+                </div>
+                <div class="easter2">
+                    <img src="Hats.jpg" alt="Hats" height="80px" width="120px">
+                    <p style="font-size: 12px;">Hats</p>
+                </div>
+            </div>
+            <div class="box8row2" style="display: flex; margin-top: 29px;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Actionfigures.jpg" alt="Action figures" height="80px" width="120px">
+                    <p style="font-size: 12px;">Action figures</p>
+                </div>
+                <div class="easter2">
+                    <img src="Mugs.jpg" alt="Mugs" height="80px" width="120px">
+                    <p style="font-size: 12px;">Mugs</p>
+                </div>
+            </div>
+            <button class="quick-add-btn" onclick="addToCartAndNotify(20)">Add to Cart - $24</button>
+            <h6 class="links" style="font-size: small; font-weight: 10; margin-top: 40px; color: rgb(80 , 80 ,217);">See
+                more</h6>
+        </div>
+        <div class="box9 box" style="margin-top: 10px;" data-product-id="5">
+            <h2>Deals on top categories</h2>
+            <div class="box8row1" style="margin-top: 29px; display: flex;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Books.jpg" alt="Books" height="80px" width="120px">
+                    <p style="font-size: 12px;">Books</p>
+                </div>
+                <div class="easter2">
+                    <img src="Fashion.jpg" alt="Fashion" height="80px" width="120px">
+                    <p style="font-size: 12px;">Fashion</p>
+                </div>
+            </div>
+            <div class="box8row2" style="display: flex; margin-top: 29px;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="PC.jpg" alt="PC" height="80px" width="120px">
+                    <p style="font-size: 12px;">PC</p>
+                </div>
+                <div class="easter2">
+                    <img src="Beauty.jpg" alt="Beauty" height="80px" width="120px">
+                    <p style="font-size: 12px;">Beauty</p>
+                </div>
+            </div>
+            <button class="quick-add-btn" onclick="addToCartAndNotify(5)">Add to Cart - $35</button>
+            <h6 class="links" style="font-size: small; font-weight: 10; margin-top: 30px; color: rgb(80 , 80 ,217);">
+                Discover more</h6>
+        </div>
+        <div class="box9 box" style="margin-top: 10px;" data-product-id="14">
+            <h2>Finds for Home</h2>
+            <div class="box8row1" style="margin-top: 29px; display: flex;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Kitchen.jpg" alt="Kitchen" height="80px" width="120px">
+                    <p style="font-size: 12px;">Kitchen</p>
+                </div>
+                <div class="easter2">
+                    <img src="HomeDecor.jpg" alt="Home Decor" height="80px" width="120px">
+                    <p style="font-size: 12px;">Home Decor</p>
+                </div>
+            </div>
+            <div class="box8row2" style="display: flex; margin-top: 29px;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Dining.jpg" alt="Dining" height="80px" width="120px">
+                    <p style="font-size: 12px;">Dining</p>
+                </div>
+                <div class="easter2">
+                    <img src="Smart Home.jpg" alt="Smart Home" height="80px" width="120px">
+                    <p style="font-size: 12px;">Smart Home</p>
+                </div>
+            </div>
+            <button class="quick-add-btn" onclick="addToCartAndNotify(14)">Add to Cart - $29</button>
+            <h6 class="links" style="font-size: small; font-weight: 10; margin-top: 40px; color: rgb(80 , 80 ,217);">
+                Discover more</h6>
+        </div>
+        <div class="box9 box" style="margin-top: 10px;" data-product-id="19">
+            <h2>Explore more in sports</h2>
+            <div class="box8row1" style="margin-top: 29px; display: flex;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Cycling.jpg" alt="Cycling" height="80px" width="120px">
+                    <p style="font-size: 12px;">Cycling</p>
+                </div>
+                <div class="easter2">
+                    <img src="Running.jpg" alt="Running" height="80px" width="120px">
+                    <p style="font-size: 12px;">Running</p>
+                </div>
+            </div>
+            <div class="box8row2" style="display: flex; margin-top: 29px;">
+                <div class="easter1" style="margin-right: 19px;">
+                    <img src="Golf.jpg" alt="Golf" height="80px" width="120px">
+                    <p style="font-size: 12px;">Golf</p>
+                </div>
+                <div class="easter2">
+                    <img src="Handbags.jpg" alt="Handbags" height="80px" width="120px">
+                    <p style="font-size: 12px;">Handbags</p>
+                </div>
+            </div>
+            <button class="quick-add-btn" onclick="addToCartAndNotify(19)">Add to Cart - $299</button>
+            <h6 class="links" style="font-size: small; font-weight: 10; margin-top: 30px; color: rgb(80 , 80 ,217);">
+                Explore more</h6>
+        </div>
+    </div>
+    <div class="footer" style="margin-top:1600px ;">
+        <div class="foot_panel1">
+            Back to Top
+        </div>
+        <div class="foot_panel2" style="height: 300px;">
+            <ul>
+                <p style="font-weight: bold;">Get to Know Us</p>
+                <a href="">Blog</a>
+                <a href="">About Amazon</a>
+                <a href="">Investor Relations</a>
+                <a href="">Amazon Devices</a>
+                <a href="">Amazon Science</a>
+            </ul>
+            <ul>
+                <p style="font-weight: bold;">Make Money with Us</p>
+                <a>Sell products on Amazon</a>
+                <a href="">Sell on Amazon Business</a>
+                <a href="">Sell apps on Amazon</a>
+                <a href="">Become an Affiliate</a>
+                <a href="">Advertise Your Products</a>
+                <a href="">Self-Publish with Us</a>
+                <a href="">Host an Amazon Hub</a>
+                <a href="">›See More Make Money with Us</a>
+            </ul>
+            <ul>
+                <p style="font-weight: bold;">Amazon Payment Products</p>
+                <a href="">Amazon Business Card</a>
+                <a href="">Shop with Points</a>
+                <a href="">Reload Your Balance</a>
+                <a href="">Amazon Currency Converter</a>
+            </ul>
+            <ul>
+                <p style="font-weight: bold;">Let Us Help You</p>
+                <a href="">Amazon and COVID-19</a>
+                <a href="">Your Account</a>
+                <a href="">Your Orders</a>
+                <a href="">Shipping Rates & Policies</a>
+                <a href="">Returns & Replacements</a>
+                <a href="">Manage Your Content and Devices</a>
+                <a href="">Help</a>
+            </ul>
+        </div>
+        <div class="foot_panel3" style="display: flex;">
+            <div class="footlogo" style="margin-top: 10px;"><img src="logo.png" alt="Amazon Logo" height="50px" width="100px">
+            </div>
+            <div class="Language"
+                style="border: 1.5px solid white; height: 30px; width: 150px; margin-top: 15px; border-radius:  0%;">
+                <i style="margin-top: 5px; margin-left: 5px;" class="fa-solid fa-globe"></i> English <select
+                    name="language" id="English"></select>
+            </div>
+            <div class="usd"
+                style="border :1.5px solid white; height: 30px; width: 150px;margin-top: 15px; margin-left: 19px;">
+                <p style="margin-top: 5px; margin-left: 11px;">$ USD-U.S Dollar</p>
+            </div>
+            <div class="flag"
+                style="border :1.5px solid white; height: 30px; width: 180px;margin-top: 15px; margin-left: 19px;">
+                <img src="flag.png" alt="US Flag" height="15px" width="22px"
+                    style="margin-top: 3px; margin-left: 5px; margin-right: 10px;">
+                <p style="margin-top: -15px; margin-left: 44px;"> United States</p></img>
+            </div>
+        </div>
+        <div class="foot_panel4" style="display: block;">
+            <div class="panel4row1" style="display: flex;">
+                <div class="column1">
+                    <ul>
+                        <p style="font-weight: bold; color: white;">Amazon Music</p>
+                        <a style="height: 20px; width: 100px;" class="footlink" href="">Stream millions of songs</a>
+                    </ul>
+                </div>
+                <div class="column2">
+                    <ul>
+                        <p style="font-weight: bold; color: white;">Amazon ads</p>
+                        <a style="height: 20px; width: 120px;" class="footlink" href="">Reach customers wherever they
+                            spend their time</a>
+                    </ul>
+                </div>
+                <div class="column3">
+                    <ul>
+                        <p style="font-weight: bold; color: white;">6pm</p>
+                        <a style="height: 0px; width: 120px;" href="" class="footlink">Score deals on fashion brands</a>
+                    </ul>
+                </div>
+                <div class="column4">
+                    <ul>
+                        <p style="font-weight: bold; color: white;">AbeBooks</p>
+                        <a style="height: 0px; width: 120px; " class="footlink" href="">Books, art & collectibles</a>
+                    </ul>
+                </div>
+            </div>
+            <div class="panel4"
+                style="display: flex; color: white; margin-left: 400px; margin-top: 100px;  margin-right: 19px;">
+                <a href="" style="color: white; margin-right: 19px;" class="footlink">Privacy notice</a>
+                <a href="" style="color: white;  margin-right: 19px; " class="footlink">Consumer Health Data Privacy
+                    Disclosure</a>
+                <a href="" style="color: white; margin-right: 19px;" class="footlink">Your Ads Privacy Choices</a>
+            </div>
+            <div class="panel5row1">
+                <p style="color: white; margin-left: 500px; margin-top: 9px;">© 1996-2026, Amazon.com, Inc. or its
+                    affiliates</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="products-data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
